@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patrick Nyembe</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+    });
+</script>
+
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            
+            <a href="#" class="nav-logo">
+                <img src="assets/images/logo.png" alt="Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+            </nav>
+
+            <div class="nav-action">
+                <a href="assets/docs/resume.pdf" class="nav-link" target="_blank">
+                    <i class="bx bx-download" style="font-size: 1.1rem; vertical-align: middle; margin-right: 4px;"></i>
+                    <span>Resume</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="hero-container">
+        <section id="about" class="hero-content">
+            <p class="hero-tagline">Software Developer & Aspiring Data Scientist</p>
+            <h1 class="hero-title">Patrick Nyembe</h1>
+            <p class="hero-description">
+                Building high-performance data pipelines, predictive models, and clean full-stack systems. Specialized in Python software engineering, sports analytics automation, and clean application architecture.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="cta-link-primary">View Work</a>
+                <a href="#skills" class="cta-link-secondary">Technical Stack</a>
+            </div>
+        </section>
+    </main>
+
+    <section id="skills" class="skills-container">
+        <div class="section-header">
+            <p class="section-label">01 / Capabilities</p>
+            <h2 class="section-title">Technical Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skills-column">
+                <h3 class="column-heading">Core & Languages</h3>
+                <div class="skills-list">
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="bx bxl-python"></i> Python</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="bx bx-data"></i> SQL</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" style="width: 70%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="bx bx-table"></i> Pandas</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="bx bx-math"></i> NumPy & Matplotlib</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" style="width: 75%;"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="skills-column">
+                <h3 class="column-heading">Data Operations</h3>
+                <div class="skills-list">
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="bx bx-brush"></i> Data Cleaning</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="bx bx-search-alt"></i> Exploratory Data Analysis</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="bx bx-layer"></i> Feature Engineering</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" style="width: 70%;"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-container">
+        <div class="section-header">
+            <p class="section-label">02 / Selected Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-list">
+            
+            <article class="project-item">
+                
+                <div class="project-meta">
+                    <span class="project-year">2026</span>
+                    <h3 class="project-name">RequestX v1</h3>
+                    <div class="project-image-wrapper">
+                        <img src="assets/images/requestx-preview.png" alt="RequestX Interface Preview" class="project-img">
+                    </div>
+                </div>
+
+                <div class="project-details">
+                    <p class="project-description">
+                        A multi-threaded desktop API testing client built to handle concurrent HTTP requests, performance benchmarking, and real-time response parsing. Designed to streamline backend architecture testing and optimization.
+                    </p>
+                    
+                    <div class="project-footer">
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Multi-threading</span>
+                            <span>API Testing</span>
+                        </div>
+                        
+                        <a href="https://github.com/patrick-nyembe/requestx_cli_client" class="project-git-link" target="_blank" rel="noopener noreferrer">
+                            <i class="bx bxl-github"></i> Source Code
+                        </a>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <section id="certifications" class="certs-container">
+        <div class="section-header">
+            <p class="section-label">03 / Achievements</p>
+            <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="certs-list">
+            
+            <div class="cert-item">
+                <div class="cert-meta">
+                    <span class="cert-year">2025</span>
+                    <h3 class="cert-title">Diploma in Information Technology</h3>
+                </div>
+                <div class="cert-issuer">
+                    <span>Vaal University of Technology</span>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-meta">
+                    <span class="cert-year">2026</span>
+                    <h3 class="cert-title">Data Analysis with Python</h3>
+                </div>
+                <div class="cert-issuer">
+                    <span>freeCodeCamp</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</body>
+</html>
